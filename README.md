@@ -1,38 +1,38 @@
 Hello, I'm Nayela Khan! 👋
 
-**About Me**
+Aspiring Data Analyst | MBA Graduate in HR & Finance
 
 
-I am an MBA graduate in HR and Finance, currently learning Data Analytics and building my technical skills.
+Welcome to my GitHub profile!
 
-I am interested in analysing data, finding insights, and helping businesses make better decisions.
+I am an MBA graduate in HR & Finance, currently transitioning into Data Analytics and developing my technical skills.
 
-**My Learning Journey**
+I am passionate about working with data, discovering meaningful insights, and helping businesses make data- driven decisions.
 
-📊 Excel – Learning data analysis and dashboards
+**Skills & Learning Journey**
 
-🗄️ SQL – Learning database querying
+📊 Excel – Data analysis and dashboards
 
-📈 Power BI – Learning data visualization
+🗄️ SQL – Database Management and querying
 
-🐍 Python – Planning to learn data analysis with Python
+📈 Power BI – Data visualization & Reporting
+
+🐍 Python – Currently Learning
 
 **My Goals**			
 
-Become a Data Analyst.
+Build practical Data Analytics projects.
 
-Build practical real-world projects.
+Strengthen my technical and analytical skills.
 
-Develop strong analytical and problem-solving skills.
+Develop a professional Data Analyst portfolio.
+
+Explore real-world business problems through data.
 
 **Upcoming Projects**
 
-HR Analytics Dashboard
+Coming soon! Stay tuned as I build my Data Analytics portfolio. 
 
-Financial Data Analysis
+**Let`s Connect**
 
-Sales Performance Dashboard
-
-**Connect With Me**
-
-GitHub: My GitHub Profile
+I am always open to learning, collaboration, and connecting with the fellow data enthusiasts.
